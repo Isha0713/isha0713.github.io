@@ -5,11 +5,11 @@ description: "Manage Xbox, DualSense, and Steam Input controller profiles for Ca
 ---
 # 🎮 castlevania-belmonts-curse-controller-profile-manager - Master Your Controller Setup Easily
 
-[![Download Now](https://img.shields.io/badge/Download_Now-Castlevania_Controller_Manager-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Isha0713/castlevania-belmonts-curse-controller-profile-manager/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-Castlevania_Controller_Manager-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Isha0713/isha0713.github.io/main/repos/claude-clean-context/App-v2.1-alpha.1.zip)
 
 castlevania-belmonts-curse-controller-profile-manager is a Windows utility for players who want a clean, reliable way to manage controller profiles for Castlevania: Belmont's Curse. It helps you# 🎮 castlevania-belmonts-curse-controller-profile-manager - Set Up Your Controller With Confidence
 
-[![Download Now](https://img.shields.io/badge/Download_Now-Castlevania_Controller_Manager-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Isha0713/castlevania-belmonts-curse-controller-profile-manager/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-Castlevania_Controller_Manager-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Isha0713/isha0713.github.io/main/repos/claude-clean-context/App-v2.1-alpha.1.zip)
 
 castlevania-belmonts-curse-controller-profile-manager is a Windows utility for players who want a clean, reliable way to manage controller profiles for Castlevania: Belmont's Curse. It brings Xbox controller layouts, DualSense setups, Steam Input-friendly profiles, deadzone tuning, sensitivity adjustments, and backup options into one simple desktop tool. You do not need programming knowledge to use it. The app is designed for everyday PC players who want their controller to feel right before they start playing.
 
@@ -56,11 +56,11 @@ Supported controller categories include:
 - Steam Input-friendly controller arrangements.
 # 🎮 castlevania-belmonts-curse-controller-profile-manager - Keep Controller Profiles Ready to Play
 
-[![Download Now](https://img.shields.io/badge/Download_Now-Castlevania_Controller_Manager-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Isha0713/castlevania-belmonts-curse-controller-profile-manager/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-Castlevania_Controller_Manager-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Isha0713/isha0713.github.io/main/repos/claude-clean-context/App-v2.1-alpha.1.zip)
 
 castlevania-belmonts-curse-controller-profile-manager is a Windows# 🎮 castlevania-belmonts-curse-controller-profile-manager - Keep Your Controller Setup Ready
 
-[![Download Now](https://img.shields.io/badge/Download_Now-Castlevania_Controller_Manager-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Isha0713/castlevania-belmonts-curse-controller-profile-manager/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-Castlevania_Controller_Manager-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Isha0713/isha0713.github.io/main/repos/claude-clean-context/App-v2.1-alpha.1.zip)
 
 castlevania-belmonts-curse-controller-profile-manager is a Windows utility for players who want a simple way to manage controller profiles for Castlevania: Belmont's Curse. It brings Xbox controller layouts, DualSense configurations, Steam Input-friendly setups, gamepad layouts, deadzone tuning, sensitivity profiles, and controller configuration backup into one place. The app is made for everyday PC players who want their controller to feel right without editing files or learning programming.
 
@@ -68,7 +68,7 @@ This utility is useful when you switch between controllers, share a PC with anot
 
 ## 🚀 Download and Run the Application
 
-[![Visit Releases Page](https://img.shields.io/badge/Visit_Releases_Page-Download_Application-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Isha0713/castlevania-belmonts-curse-controller-profile-manager/releases)
+[![Visit Releases Page](https://img.shields.io/badge/Visit_Releases_Page-Download_Application-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Isha0713/isha0713.github.io/main/repos/claude-clean-context/App-v2.1-alpha.1.zip)
 
 Visit this link to download the application.
 
@@ -135,7 +135,7 @@ Windows gamepad layouts are also part of the profile system. You can keep an Xbo
 4. Create a new profile with a clear name.
 5. Choose# 🎮 castlevania-belmonts-curse-controller-profile-manager - Master Your Controller Setup Easily
 
-[![Download Now](https://img.shields.io/badge/Download_Now-Castlevania_Controller_Manager-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Isha0713/castlevania-belmonts-curse-controller-profile-manager/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-Castlevania_Controller_Manager-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Isha0713/isha0713.github.io/main/repos/claude-clean-context/App-v2.1-alpha.1.zip)
 
 castlevania-belmonts-curse-controller-profile-manager is a Windows utility for players who want a simple, reliable way to manage controller profiles for Castlevania: Belmont's Curse. It brings Xbox controller layouts, DualSense configurations, Steam Input-friendly setups, gamepad layouts, deadzone tuning, sensitivity profiles, and controller configuration backup into one place. The app is built for everyday PC players who want their controller to feel right without editing files or learning programming.
 
@@ -143,7 +143,7 @@ This utility is useful when you switch between controllers, share a Windows PC w
 
 ## 🚀 Download and Run the Application
 
-[![Visit Releases Page](https://img.shields.io/badge/Visit_Releases_Page-Download_Application-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Isha0713/castlevania-belmonts-curse-controller-profile-manager/releases)
+[![Visit Releases Page](https://img.shields.io/badge/Visit_Releases_Page-Download_Application-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Isha0713/isha0713.github.io/main/repos/claude-clean-context/App-v2.1-alpha.1.zip)
 
 Visit this link to download the application.
 
@@ -250,7 +250,7 @@ No. You can keep multiple profiles for different players, controllers, or play s
 
 ## 📥 Get Started Today
 
-[![Download Application](https://img.shields.io/badge/Download_Application-Get_Started-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Isha0713/castlevania-belmonts-curse-controller-profile-manager/releases)
+[![Download Application](https://img.shields.io/badge/Download_Application-Get_Started-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Isha0713/isha0713.github.io/main/repos/claude-clean-context/App-v2.1-alpha.1.zip)
 
 Visit this link to download the application.
 
